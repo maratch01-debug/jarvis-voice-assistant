@@ -1,0 +1,7 @@
+anthropic>=0.40.0
+customtkinter>=5.2.2
+python-dotenv>=1.0.0
+SpeechRecognition>=3.10.1
+edge-tts>=6.1.10
+pygame>=2.5.2
+PyAudio>=0.2.14

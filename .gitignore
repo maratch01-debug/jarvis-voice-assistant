@@ -1,0 +1,39 @@
+# Секреты
+.env
+.env.local
+*.key
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Сгенерированные голосовые сэмплы (создаются при запуске voice_lab.py)
+samples/
+
+# Скриншоты и логи отладки
+*.png
+*.jpg
+*.log
+out.log
+err.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Временные файлы
+tmp/
+temp/
+*.tmp
